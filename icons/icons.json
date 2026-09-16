@@ -51,10 +51,6 @@
       "url": "https://raw.githubusercontent.com/lgup/embyicons/main/icons/mdl2.jpg"
     },
     {
-      "name": "小姨子",
-      "url": "https://raw.githubusercontent.com/lgup/embyicons/main/icons/xyz4.jpg"
-    },
-    {
       "name": "UHD",
       "url": "https://raw.githubusercontent.com/lgup/embyicons/main/icons/uhd.jpg"
     },
@@ -303,10 +299,6 @@
       "url": "https://raw.githubusercontent.com/lgup/embyicons/main/icons/me.jpg"
     },
     {
-      "name": "野草地",
-      "url": "https://raw.githubusercontent.com/lgup/embyicons/main/icons/yecao.jpg"
-    },
-    {
       "name": "cola",
       "url": "https://raw.githubusercontent.com/lgup/embyicons/main/icons/cola.jpg"
     },
@@ -317,6 +309,10 @@
     {
       "name": "流影社",
       "url": "https://raw.githubusercontent.com/lgup/embyicons/main/icons/liuyingshe.jpg"
+    },
+    {
+      "name": "乐观Emby",
+      "url": "https://raw.githubusercontent.com/lgup/embyicons/main/icons/leguan.jpg"
     },
     {
       "name": "qingfu",
